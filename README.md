@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi, I'm Ziyad
 
-<!--
-**ziyadalawami/ziyadalawami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```ts
+const ziyad = {
+  role: "Software Engineer",
+  startedWith: ["C++", "databases"],
+  recentlyShipped: "Zahra, an online flower shop in English and Arabic",
+  buildingNow: "a couple of new projects",
+  workflow: ["write the spec", "build in small steps", "test as I go"],
+  stack: ["TypeScript", "React", "Next.js", "Python", "PostgreSQL"],
+  learning: "how complete software fits together, one piece at a time",
+};
+```
 
-Here are some ideas to get you started:
+🌸 [Zahra](https://github.com/ziyadalawami/zahra-flowers) · [live demo](https://zahra-florist.vercel.app)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💬 [LinkedIn](https://www.linkedin.com/in/ziyadalawami)
+
+<!-- 🌐 Check out my [portfolio](https://YOUR-PORTFOLIO-LINK) 👈 -->
