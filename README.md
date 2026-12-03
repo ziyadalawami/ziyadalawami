@@ -4,7 +4,7 @@
 const ziyad = {
   role: "Software Engineer",
   startedWith: ["C++", "databases"],
-  recentlyShipped: "Zahra, an online flower shop in English and Arabic",
+  recentlyShipped: "Zahra, an online flower shop with an admin dashboard",
   buildingNow: "a couple of new projects",
   workflow: ["write the spec", "build in small steps", "test as I go"],
   stack: ["TypeScript", "React", "Next.js", "Python", "PostgreSQL"],
