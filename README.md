@@ -12,10 +12,12 @@ const ziyad = {
 };
 ```
 
-🌸 [Zahra](https://github.com/ziyadalawami/zahra-flowers) · [live demo](https://zahra-florist.vercel.app)
+#### Projects
 
-🍽️ Daypart · in progress
+🌸 **[Zahra](https://github.com/ziyadalawami/zahra-flowers)** &nbsp;·&nbsp; [live demo](https://zahra-florist.vercel.app)
 
-💬 [LinkedIn](https://www.linkedin.com/in/ziyadalawami)
+🍽️ **Daypart** &nbsp;·&nbsp; _in progress_
 
-🌐 Check out my [portfolio](https://ziyadalawami.dev)
+---
+
+💬 [LinkedIn](https://www.linkedin.com/in/ziyadalawami) &nbsp;&nbsp;|&nbsp;&nbsp; 🌐 Check out my [portfolio](https://ziyadalawami.dev) 👈
