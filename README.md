@@ -20,4 +20,4 @@ const ziyad = {
 
 #### Find me
 
-🌐 **[Portfolio](https://ziyadalawami.dev)** &nbsp;·&nbsp; 💬 **[LinkedIn](https://www.linkedin.com/in/ziyadalawami)**
+🌐 **[Portfolio](https://ziyadalawami.dev)** &nbsp;·&nbsp; 💬 **[LinkedIn](https://www.linkedin.com/in/ziyadalawami)** &nbsp;·&nbsp; ✉️ **[Email](mailto:hello@ziyadalawami.dev)**
