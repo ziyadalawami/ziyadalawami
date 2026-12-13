@@ -18,6 +18,6 @@ const ziyad = {
 
 🍽️ **Daypart** &nbsp;·&nbsp; _in progress_
 
----
+#### Find me
 
-💬 [LinkedIn](https://www.linkedin.com/in/ziyadalawami) &nbsp;&nbsp;|&nbsp;&nbsp; 🌐 Check out my [portfolio](https://ziyadalawami.dev) 👈
+🌐 **[Portfolio](https://ziyadalawami.dev)** &nbsp;·&nbsp; 💬 **[LinkedIn](https://www.linkedin.com/in/ziyadalawami)**
