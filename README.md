@@ -5,7 +5,7 @@ const ziyad = {
   role: "Software Engineer",
   startedWith: ["C++", "databases"],
   recentlyShipped: "Zahra, an online flower shop with an admin dashboard",
-  buildingNow: "Daypart, menus that change with the time of day",
+  buildingNow: "Dayparts, menus that change with the time of day",
   workflow: ["write the spec", "build in small steps", "test as I go"],
   stack: ["TypeScript", "React", "Next.js", "Python", "PostgreSQL"],
   learning: "how complete software fits together, one piece at a time",
@@ -18,7 +18,7 @@ const ziyad = {
 **🌸 [Zahra](https://github.com/ziyadalawami/zahra-flowers)** &nbsp;<sub>[live demo ↗](https://zahra-florist.vercel.app)</sub><br>
 <sub>An online flower shop in English and Arabic, with an admin dashboard</sub>
 
-**☕ Daypart** &nbsp;<sub>_in progress_</sub><br>
+**☕ Dayparts** &nbsp;<sub>_in progress_</sub><br>
 <sub>Menus for cafés and restaurants that change with the time of day</sub>
 
 #### 💬 Find me
