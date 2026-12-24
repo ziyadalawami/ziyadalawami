@@ -15,7 +15,7 @@ const ziyad = {
 
 #### 🛠️ Projects
 
-**🌸 [Zahra](https://github.com/ziyadalawami/zahra-flowers)** &nbsp;<sub>[live demo ↗](https://zahra-florist.vercel.app)</sub><br>
+**🌸 [Zahra](https://github.com/ziyadalawami/zahra)** &nbsp;<sub>[live demo ↗](https://zahra-florist.vercel.app)</sub><br>
 <sub>An online flower shop in English and Arabic, with an admin dashboard</sub>
 
 **☕ Dayparts** &nbsp;<sub>_in progress_</sub><br>
