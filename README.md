@@ -3,12 +3,12 @@
 ```ts
 const ziyad = {
   role: "Software Engineer",
-  startedWith: ["C++", "databases"],
-  recentlyShipped: "Zahra, an online flower shop with an admin dashboard",
-  buildingNow: "Dayparts, menus that change with the time of day",
+  startedWith: ["C++", "problem solving"],
+  recentlyShipped: "Zahra, an online flower shop",
+  buildingNow: "Dayparts, a menu app for cafés",
   workflow: ["write the spec", "build in small steps", "test as I go"],
-  stack: ["TypeScript", "React", "Next.js", "Python", "PostgreSQL"],
-  learning: "how complete software fits together, one piece at a time",
+  stack: ["TypeScript", "React", "Next.js", "Node.js", "Python", "PostgreSQL"],
+  learning: "how all the parts of an app fit together",
 };
 ```
 
